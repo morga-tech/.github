@@ -15,7 +15,7 @@
 
 ### What we make
 
-| | |
+| Product | What it does |
 |---|---|
 | **Zagarr** | Turns spoken Burmese into text. |
 | **Morga Business AI** *(in progress)* | An AI workspace for Myanmar businesses: chat, documents, Burmese OCR and company search. |
