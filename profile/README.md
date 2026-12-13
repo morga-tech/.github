@@ -17,6 +17,6 @@
 
 | Product | What it does |
 |---|---|
-| **Zagarr** | Turns spoken Burmese into text. |
+| **[Zagarr](https://zagarr.com)** | Turns spoken Burmese into text. |
 
 More is on the way.
